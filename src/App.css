@@ -1,0 +1,131 @@
+/* ===== By Venue Creative brand palette ===== */
+:root {
+  --bvc-primary: #1e2a78; /* deep navy */
+  --bvc-secondary: #8e24aa; /* purple */
+  --bvc-accent: #ff6f61; /* coral */
+  --bvc-success: #43a047; /* green */
+  --bvc-info: #1e88e5; /* blue */
+  --bvc-muted: #7e57c2; /* violet */
+  --bvc-bg: #fae36f; /* Yellow background */
+  --bvc-card: #ffffff;
+  --bvc-heading: #1f2937;
+  --bvc-subtle: #333333; /* darker subtle text on yellow */
+}
+
+/* Global */
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: var(--bvc-bg);
+}
+body {
+  background: var(--bvc-bg);
+  font-family: Arial, sans-serif;
+  color: var(--bvc-heading);
+}
+
+/* Container */
+#bvc-kpi.container {
+  background: var(--bvc-bg);
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Sticky toggle */
+#bvc-kpi .sticky-toggle {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fae36f; /* semi-transparent yellow */
+  backdrop-filter: saturate(180%) blur(6px);
+  -webkit-backdrop-filter: saturate(180%) blur(6px);
+  margin: -8px -8px 12px;
+  padding: 8px 8px 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+#bvc-kpi .toggle-inner {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+#bvc-kpi .toggle-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+  background: #e0e0e0;
+  font-weight: 600;
+  color: #000;
+}
+#bvc-kpi .toggle-btn.active {
+  background: var(--bvc-primary);
+  color: #fff;
+}
+
+/* Section headers */
+#bvc-kpi .section-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 4px 10px;
+  padding-bottom: 4px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--bvc-heading);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+}
+#bvc-kpi .badge {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+}
+#bvc-kpi .badge-reach {
+  background: var(--bvc-info);
+}
+#bvc-kpi .badge-revenue {
+  background: var(--bvc-secondary);
+}
+#bvc-kpi .badge-ops {
+  background: var(--bvc-muted);
+}
+
+/* KPI Grid — force 3 per row */
+#bvc-kpi .grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100%;
+}
+@media (max-width: 1024px) {
+  #bvc-kpi .grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 640px) {
+  #bvc-kpi .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* KPI Card */
+#bvc-kpi .card {
+  background: var(--bvc-card);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  width: 100%;
+}
+#bvc-kpi .card h3 {
+  margin: 0 0 0.5rem;
+  text-align: center;
+  color: var(--bvc-heading);
+}
